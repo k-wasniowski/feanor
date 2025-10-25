@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "webrtc",
+]
+resolver = "2"
+
+[profile.dev]
+opt-level = 0
